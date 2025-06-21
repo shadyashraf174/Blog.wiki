@@ -1,4 +1,5 @@
 # Unit Test Documentation
+![image](https://github.com/user-attachments/assets/55f799fd-a753-46ee-99b6-fb55ed5a579b)
 
 ## 1. Data Validation Tests
 
@@ -6,7 +7,7 @@
 **Shortcoming:** Data integrity verification  
 **Description:** Verifies the database contains exactly 3 blog posts after seeding  
 **Example:** "After seeding, the database should contain exactly 3 blog posts"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L71-L79
 ```csharp
 [TestMethod]
 public void SeedData_ContainsExactlyThreeBlogPosts()
@@ -20,7 +21,7 @@ public void SeedData_ContainsExactlyThreeBlogPosts()
 **Shortcoming:** Data consistency verification  
 **Description:** Checks Post1 has exactly 3 comments as specified  
 **Example:** "Post titled 'Post1' should contain exactly 3 comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L81-L92
 ```csharp
 [TestMethod]
 public void SeedData_Post1_HasExactlyThreeComments()
@@ -37,7 +38,7 @@ public void SeedData_Post1_HasExactlyThreeComments()
 **Shortcoming:** Data consistency verification  
 **Description:** Verifies Post2 has exactly 2 comments  
 **Example:** "Post titled 'Post2' should contain exactly 2 comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L94-L105
 ```csharp
 [TestMethod]
 public void SeedData_Post2_HasExactlyTwoComments()
@@ -54,7 +55,7 @@ public void SeedData_Post2_HasExactlyTwoComments()
 **Shortcoming:** Data consistency verification  
 **Description:** Ensures Post3 has exactly 4 comments  
 **Example:** "Post titled 'Post3' should contain exactly 4 comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L107-L118
 ```csharp
 [TestMethod]
 public void SeedData_Post3_HasExactlyFourComments()
@@ -71,7 +72,7 @@ public void SeedData_Post3_HasExactlyFourComments()
 **Shortcoming:** Date validation  
 **Description:** Confirms no comments have future dates  
 **Example:** "All comments should have creation dates in the past"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L120-L130
 ```csharp
 [TestMethod]
 public void SeedData_AllCommentsHaveValidDates()
@@ -89,7 +90,7 @@ public void SeedData_AllCommentsHaveValidDates()
 **Shortcoming:** Complex query verification  
 **Description:** Validates comment count for user Petr  
 **Example:** "User 'Petr' should have exactly 2 comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L137-L147
 ```csharp
 [TestMethod]
 public void Query1_CountCommentsPerUser_PetrHasTwoComments()
@@ -105,7 +106,7 @@ public void Query1_CountCommentsPerUser_PetrHasTwoComments()
 **Shortcoming:** Complex query verification  
 **Description:** Validates comment count for user Elena  
 **Example:** "User 'Elena' should have exactly 3 comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L149-L159
 ```csharp
 [TestMethod]
 public void Query1_CountCommentsPerUser_ElenaHasThreeComments()
@@ -121,7 +122,7 @@ public void Query1_CountCommentsPerUser_ElenaHasThreeComments()
 **Shortcoming:** Complex query verification  
 **Description:** Validates comment count for user Ivan  
 **Example:** "User 'Ivan' should have exactly 4 comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L161-L171
 ```csharp
 [TestMethod]
 public void Query1_CountCommentsPerUser_IvanHasFourComments()
@@ -137,7 +138,7 @@ public void Query1_CountCommentsPerUser_IvanHasFourComments()
 **Shortcoming:** Sorting verification  
 **Description:** Checks post ordering by most recent comment  
 **Example:** "Posts should be ordered as Post2, Post1, Post3 by last comment date"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L173-L191
 ```csharp
 [TestMethod]
 public void Query2_PostsOrderedByLastCommentDate_CorrectOrder()
@@ -161,7 +162,7 @@ public void Query2_PostsOrderedByLastCommentDate_CorrectOrder()
 **Shortcoming:** Complex query verification  
 **Description:** Validates count of most recent comments by Ivan  
 **Example:** "User 'Ivan' should have 2 most recent comments across posts"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L173-L191
 ```csharp
 [TestMethod]
 public void Query3_CountLastCommentsPerUser_IvanHasTwo()
@@ -179,7 +180,7 @@ public void Query3_CountLastCommentsPerUser_IvanHasTwo()
 **Shortcoming:** Performance verification  
 **Description:** Ensures post retrieval meets performance requirements  
 **Example:** "Getting all posts should complete in under 50ms"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L225-L238
 ```csharp
 [TestMethod]
 public void Query_Performance_GetAllPostsUnder50ms()
@@ -198,7 +199,7 @@ public void Query_Performance_GetAllPostsUnder50ms()
 **Shortcoming:** Create operation verification  
 **Description:** Tests blog post creation persistence  
 **Example:** "New post 'New Post' should be saved to database"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L245-L257
 ```csharp
 [TestMethod]
 public void Create_NewBlogPost_SavesToDatabase()
@@ -214,7 +215,7 @@ public void Create_NewBlogPost_SavesToDatabase()
 **Shortcoming:** Create operation verification  
 **Description:** Tests comment creation persistence  
 **Example:** "New comment 'New Comment' should be saved to database"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L259-L272
 ```csharp
 [TestMethod]
 public void Create_NewComment_SavesToDatabase()
@@ -231,7 +232,7 @@ public void Create_NewComment_SavesToDatabase()
 **Shortcoming:** Update operation verification  
 **Description:** Tests post title update persistence  
 **Example:** "Post title should update to 'Updated Title' in database"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L274-L287
 ```csharp
 [TestMethod]
 public void Update_BlogPostTitle_UpdatesInDatabase()
@@ -248,7 +249,7 @@ public void Update_BlogPostTitle_UpdatesInDatabase()
 **Shortcoming:** Delete operation verification  
 **Description:** Tests post deletion from database  
 **Example:** "Deleted post should no longer exist in database"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L289-L301
 ```csharp
 [TestMethod]
 public void Delete_BlogPost_RemovesFromDatabase()
@@ -266,7 +267,7 @@ public void Delete_BlogPost_RemovesFromDatabase()
 **Shortcoming:** Navigation property verification  
 **Description:** Tests comment to post navigation  
 **Example:** "Comment should correctly reference its parent post"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L325-L336
 ```csharp
 [TestMethod]
 public void BlogComment_BlogPostNavigation_IsCorrect()
@@ -283,7 +284,7 @@ public void BlogComment_BlogPostNavigation_IsCorrect()
 **Shortcoming:** Navigation property verification  
 **Description:** Tests post to comments navigation  
 **Example:** "Post should correctly reference all its comments"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L338-L349
 ```csharp
 [TestMethod]
 public void BlogPost_CommentsNavigation_IsCorrect()
@@ -300,7 +301,7 @@ public void BlogPost_CommentsNavigation_IsCorrect()
 **Shortcoming:** Empty collection handling  
 **Description:** Tests behavior of posts with no comments  
 **Example:** "New post with no comments should return empty collection"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L351-L367
 ```csharp
 [TestMethod]
 public void BlogPost_WithNoComments_ReturnsEmptyCollection()
@@ -322,7 +323,7 @@ public void BlogPost_WithNoComments_ReturnsEmptyCollection()
 **Shortcoming:** Serialization verification  
 **Description:** Tests JSON serialization of post titles  
 **Example:** "Serialized JSON should contain all post titles"  
-**Test Method:**
+**Test Method:** https://github.com/shadyashraf174/Blog/blob/master/UnitTest.cs#L374-L386
 ```csharp
 [TestMethod]
 public void JsonOutput_ContainsAllPostTitles()
